@@ -1,0 +1,11 @@
+export const HALF_WIDTH = 1.5
+export const HEIGHT = 2.7
+export const PAINT_HEIGHT = 1.35
+export const LINTEL_HEIGHT = 2.1
+export const CORRIDOR_LENGTH = 18
+export const LAMP_GAP = 3
+export const CAB = { halfWidth: 0.9, depth: 2.2, doorHalf: 0.6 }
+export const RESTLESS_DOOR_Z = -8
+export const TELEVISION_DOOR_Z = -5.5
+export const WINDOW = { z: -15.6, half: 0.6, low: 0.95, high: 2.15 }
+export const STAIR_OPENING = { z: -10.5, half: 0.9, low: 0, high: 2.3 }
