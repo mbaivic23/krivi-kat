@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Krivi kat</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="fade"></div>
+
+    <div id="hud" hidden>
+      <p id="keys">
+        <span><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> hodanje</span>
+        <span><kbd>Shift</kbd> trčanje</span>
+        <span><kbd>Esc</kbd> pauza</span>
+      </p>
+    </div>
+
+    <main id="screen">
+      <p id="display" aria-hidden="true">P</p>
+
+      <section id="start">
+        <h1 aria-label="Krivi kat">Krivi ka<span class="loose">t</span></h1>
+        <p class="lead">Noćas čuvaš zgradu.<br />Svi katovi trebaju izgledati isto.</p>
+        <ul class="rules">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5.5 10.5 12 4l6.5 6.5" /></svg>
+            <p><strong>Sve je uredno?</strong> Prođi do lifta na drugom kraju hodnika.</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4 3.5 8.5 8 13M3.5 8.5H15a5.5 5.5 0 0 1 0 11H8" /></svg>
+            <p><strong>Nešto nije kako treba?</strong> Vrati se u lift kojim si došao.</p>
+          </li>
+        </ul>
+        <p>Dobro zapamti prizemlje. Cilj je krov.</p>
+        <label class="badge">Ime na znački <input id="name" maxlength="14" placeholder="Čuvar" autocomplete="off" spellcheck="false" /></label>
+        <button class="call" id="play" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" /></svg>
+          <span>Učitavam</span>
+        </button>
+        <div class="options">
+          <label><input type="checkbox" id="steady" /> Bez treperenja i zrna</label>
+          <label><input type="checkbox" id="low" /> Slabije računalo</label>
+        </div>
+      </section>
+
+      <section id="pause" hidden>
+        <h1>Pauza</h1>
+        <button class="call" id="resume">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" /></svg>
+          <span>Nastavi</span>
+        </button>
+        <button class="quiet" data-download hidden>Preuzmi zapis odluka</button>
+      </section>
+
+      <section id="end" hidden>
+        <h1>Krov</h1>
+        <p class="lead">Jutro je. Smjena je gotova.</p>
+        <button class="call" id="again">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 15l7-7 7 7" /></svg>
+          <span>Još jedna noć</span>
+        </button>
+        <button class="quiet" data-download hidden>Preuzmi zapis odluka</button>
+      </section>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
